@@ -2,7 +2,7 @@
     // session_start();
     if(isset($_SESSION['actif']))
     {
-      header('location:main.php');
+      header('location:/GBLLogistic/index.php?url=main.php');
     }else{ 
   ?>
 <!DOCTYPE html>
@@ -25,7 +25,7 @@
       <div class="offset-sm-3 offset-lg-4 offset-md-3 col-lg-4 col-md-6 col-sm-6">
         <div class="login">
           
-          <form action="connexion" method="POST" class="p-4">
+          <form action="/GBLLogistic/index.php?url=connexion" method="POST" class="p-4">
             <div class="form-group">
               <label>Pseudo</label>
               <input type="text" name="pseudo" class="form-control" placeholder="Pseudo..." required="">

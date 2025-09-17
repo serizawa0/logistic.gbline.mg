@@ -29,7 +29,7 @@ class View
     public function redirect($page)
     {
         
-        header('location:'.$page);
+        header('location: /GBLLogistic/index.php?url='.$page);
         exit;
     }
 }
